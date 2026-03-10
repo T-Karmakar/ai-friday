@@ -1,0 +1,126 @@
+Run Full Project
+
+Backend:
+
+uvicorn main:app --reload
+
+Frontend:
+
+npm run dev
+
+Open
+
+http://localhost:5173
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+# 🎨 Modern Hospital UI Theme
+
+Add to **Tailwind config**
+
+```js
+theme: {
+  extend: {
+    colors: {
+      primary: "#2563eb",
+      accent: "#22c55e",
+      glass: "rgba(255,255,255,0.2)"
+    }
+  }
+}
+```
+
+Glass card style
+
+```css
+.glass {
+ backdrop-filter: blur(14px);
+ background: rgba(255,255,255,0.6);
+ border-radius: 16px;
+}
+```
+
+---
+
+# 🧠 AI Agent Graph Visualization
+
+This shows how your **LangGraph agents execute**.
+
+Install:
+
+```bash
+npm install reactflow
+```
+
+# 📊 Eligibility Confidence Chart
+
+Install:
+
+```bash
+npm install recharts
+npm install react-router-dom
+
+npm install
+
+react-router-dom
+recharts
+reactflow
+axios
+
+Example data
+
+```js
+[
+ { trial:"LC-101", confidence:0.91 },
+ { trial:"LC-202", confidence:0.64 }
+]
+```
+
+
+# 📊 Dashboard Page
+
+Shows **hospital analytics**
+
+```jsx
+Patients screened today
+Trial match rate
+AI usage
+```
+
+Example metrics
+
+```
+Patients Screened: 342
+Eligible Matches: 120
+Trials Running: 12
+```
+
+---
+
+# 🚀 Hackathon Demo Flow
+
+1️⃣ open dashboard
+
+2️⃣ generate **synthetic patient**
+
+Example
+
+```
+Maria Gomez
+Age: 52
+Disease: Lung Cancer
+```
+
+3️⃣ run AI screening
+
+4️⃣ UI shows
+
+```
+Trial Match: LC-101
+Confidence: 0.91
+```
+
+5️⃣ agent graph visualizes
+
+```
+Retriever → Eligibility → Reasoning

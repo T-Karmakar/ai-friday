@@ -1,0 +1,25 @@
+[
+  {
+    "trial_id": "LC-101",
+    "disease": "Lung Cancer",
+    "min_age": 40,
+    "max_age": 75,
+    "criteria": "Patients with diagnosed lung cancer aged 40-75."
+  },
+
+  {
+    "trial_id": "BC-201",
+    "disease": "Breast Cancer",
+    "min_age": 30,
+    "max_age": 65,
+    "criteria": "Breast cancer patients between 30 and 65."
+  },
+
+  {
+  "trial_id": "DB-301",
+  "disease": "Diabetes",
+  "min_age": 25,
+  "max_age": 70,
+  "criteria": "Type 2 diabetes patients with HbA1c greater than 7."
+  }
+]
