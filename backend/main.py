@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 
 from synthetic.patient_generator import generate_patient
+#from graph.langgraph_flow import graph
 from graph.langgraph_flow import graph
 
 app = FastAPI()

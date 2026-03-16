@@ -7,3 +7,7 @@ pydantic
 faiss-cpu
 faker
 numpy
+langchain-openai
+langchain-chroma
+langchain-community
+langchain-core

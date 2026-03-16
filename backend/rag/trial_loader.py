@@ -1,5 +1,6 @@
 import json
-from langchain.docstore.document import Document
+#from langchain.docstore.document import Document
+from langchain_core.documents import Document
 from config import TRIAL_DATA_PATH
 
 
