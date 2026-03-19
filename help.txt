@@ -12,7 +12,39 @@ Open
 
 http://localhost:5173
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ReactJS Package Installation~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+npm install
+
+react-router-dom
+recharts
+reactflow
+axios
+
+
+npm install
+@mui/material
+@mui/icons-material
+framer-motion
+recharts
+reactflow
+axios
+react-router-dom
+
+
+npm create vite@latest frontend -- --template react
+cd frontend
+
+npm install
+npm install axios react-router-dom @mui/material @mui/icons-material framer-motion recharts reactflow
+
+npm install @emotion/react @emotion/styled
+
+npm install @mui/material @mui/icons-material
+npm install @mui/x-data-grid
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 # 🎨 Modern Hospital UI Theme
 
